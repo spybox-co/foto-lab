@@ -1,0 +1,14 @@
+.camera-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* &.monochrome {
+    filter: grayscale(100%);
+  }
+  &.negative {
+    filter: invert(100%);
+  }
+  &.monochrome.negative {
+    filter: grayscale(100%) invert(100%);
+  } */
+}
